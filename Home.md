@@ -10,7 +10,11 @@ RA: 10402647
 Contato: [10402647@mackenzista.com.br](mailto:10402647@mackenzista.com.br)
 
 ## [João Pedro Souza Costa Ferreira](https://github.com/j-souzacosta)
+Estudante de ciência da computação e técnico e sistemas elétricos, atualmente trabalho autonomamente com desenvolvimento de software com os meu colegas de faculdade, Especialista em python , realizei projetos científicos com a utilização de jupyter notebook com objetivo de modelar sistemas físicos.
 
+TIA: 32209452
+
+Contato: [joaopedrosouzagg27@gmail.com](mailto:joaopedrosouzagg27@gmail.com)
 
 Contato: [joaopedrosouzagg27@gmail.com](mailto:joaopedrosouzagg27@gmail.com)
 
