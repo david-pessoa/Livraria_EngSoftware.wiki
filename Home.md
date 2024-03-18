@@ -16,6 +16,6 @@ TIA: 32209452
 
 Contato: [joaopedrosouzagg27@gmail.com](mailto:joaopedrosouzagg27@gmail.com)
 
-Contato: [joaopedrosouzagg27@gmail.com](mailto:joaopedrosouzagg27@gmail.com)
+
 
 <!--coloquem seus minicurrículos-->
