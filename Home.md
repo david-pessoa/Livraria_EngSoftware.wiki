@@ -13,9 +13,11 @@ Estudante de Ciências da Computação e estagiário em desenvolvimento de softw
 
 TIA: 32207840
 
-## [João Victor Dallapé Madeira](https://github.com/Zearus)
-Estudante de Ciências da Computação, realizei o curso do FreeCodeCamp de Ciências da computação com Python, o curso de introdução a CyberSegurança da CISCO, atualmente estou realizando o curso de Análise de dados com Python do FreeCodeCamp, procurando por estágio.
+## [João Pedro de souza costa ferreira](https://github.com/Zearus)
+Estudante de ciência da computação e técnico e sistemas elétricos, atualmente trabalho autonomamente com desenvolvimento de software com os meu colegas de faculdade, Especialista em python , realizei projetos científicos com a utilização de jupyter notebook com objetivo de modelar sistemas físicos.
 
-TIA: 32209592
+TIA: 32209452
+
+Contato: [joaopedrosouzagg27@gmail.com](mailto:joaopedrosouzagg27@gmail.com)
 
 <!--coloquem seus minicurrículos-->
