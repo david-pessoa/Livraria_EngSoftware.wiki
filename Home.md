@@ -21,6 +21,7 @@ Contato: [joaopedrosouzagg27@gmail.com](mailto:joaopedrosouzagg27@gmail.com)
 Sou um estudante de Ciência da Computação da Universidade Mackenzie sempre buscando me aprimorar. Por estar sempre aprendendo sobre novas tecnologias, técnicas, ou buscando desafios e problemas, meu conhecimento está sempre melhorando. Eu tenho uma paixão por programar e busco um lugar onde eu possa utilizar meu conhecimento para desenvolver inovações e minhas habilidades possam melhorar ainda mais, já que é necessário sempre se manter atualizado no mundo da tecnologia.
 
 RA: 10401616
+
 Contato: [pedronp204@gmail.com](mailto:pedronp204@gmail.com)
 
 
