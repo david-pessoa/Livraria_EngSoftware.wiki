@@ -7,6 +7,7 @@ Nosso projeto visa criar um software para uma livraria virtual que que permita a
 Estudante de Ciências da Computação e técnico em eletrônica. Em 2023, participou do programa de Residência de Software da Empresa Júnior Mackleaps e exerceu monitoria da disciplina de Algoritmos e Programação II. Também realizou uma pesquisa de iniciação científica com o objetivo de avaliar a usabilidade em jogos digitais para idosos.  
 
 RA: 10402647  
+
 Contato: [10402647@mackenzista.com.br](mailto:10402647@mackenzista.com.br)
 
 ## [João Pedro Souza Costa Ferreira](https://github.com/j-souzacosta)
@@ -24,7 +25,12 @@ RA: 10401616
 
 Contato: [pedronp204@gmail.com](mailto:pedronp204@gmail.com)
 
+##  [Victor Vaglieri de Oliveira](https://github.com/Victor-Vaglieri)
+Sou um estudante de Ciência da Computação e entusiasta pela Inteligência Artificial com um forte interesse de criar e aprimorar soluções de obstáculos de diversas áreas. Minha jornada acadêmica tem sido aprimorada por cursos relacionados a programação, segurança da informação e gerenciamento de dados, onde adquiri conhecimentos sólidos em logica e em algoritmos. Estou constantemente em atualização com as últimas mudanças e evoluções da área, com o avanço da IA e a criação de sistemas inteligentes que impulsionem a inovação. Quero crescer na área e contribuir para a evolução da tecnologia de IA e sua possível integração nos processos já existentes.
 
+RA: 10400787
+
+Contato: [victor_vglr@hotmail.com](mailto:victor_vglr@hotmail.com)
 
 
 
