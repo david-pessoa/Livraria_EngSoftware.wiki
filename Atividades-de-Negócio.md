@@ -5,7 +5,7 @@
 * Realiza reserva de livro ausente no catálogo --> David 
 * Cancela compra de um livro --> David
 * Consulta informações de um livro --> David
-* Consulta informações da compra
+* Consulta informações da compra --> David
 * Informa autores e gêneros que gosta de ler
 * Modifica informações do seu perfil, incluindo endereço de residência
 * Analisa serviço
