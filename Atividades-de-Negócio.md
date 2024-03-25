@@ -1,9 +1,10 @@
+<!--cada um escolhe 4 atividades e coloca o nome-->
 ## Cliente
-* Faz cadastro, informando dados pessoais e endereço de residência
-* Compra um livro
-* Realiza reserva de livro ausente no catálogo
-* Cancela compra de um livro
-* Consulta informações de um livro
+* Faz cadastro, informando dados pessoais e endereço de residência  --> David
+* Compra um livro --> David
+* Realiza reserva de livro ausente no catálogo --> David 
+* Cancela compra de um livro --> David
+* Consulta informações de um livro --> David
 * Consulta informações da compra
 * Informa autores e gêneros que gosta de ler
 * Modifica informações do seu perfil, incluindo endereço de residência
