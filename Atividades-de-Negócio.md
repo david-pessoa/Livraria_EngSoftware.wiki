@@ -1,4 +1,4 @@
-<!--cada um escolhe 4 atividades e coloca o nome-->
+<!--cada um escolhe 4 atividades e coloca o nome do lado :)-->
 ## Cliente
 * Faz cadastro, informando dados pessoais e endereço de residência  --> David
 * Compra um livro --> David
