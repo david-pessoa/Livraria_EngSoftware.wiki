@@ -1,6 +1,10 @@
 # Compra de livro
-![iPhone SE - Catálogo (Home)](https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/8583cea5-0197-4f58-b589-0ab3719ffcd1)
-![iPhone SE - Catálogo Menu](https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/492325fc-b769-4307-89d8-40c873d61426)
-![iPhone SE - Consulta Livro](https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/171b9e50-0d8f-437b-96b8-eea6a1803cc0)
-![iPhone SE - Realizando pagamento](https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/23270927-a306-4911-a5fd-f047a4a5ee01)
-![iPhone SE - Pagamento concluído](https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/f99aa1ad-b5b5-462d-b305-d0cb5b75093b)
+Nesta atividade de negócio, o cliente realiza a compra de um livro existente no catálogo
+<img width="1375" alt="Captura de Tela 2024-03-29 às 17 04 15" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/385b1e4e-7f6b-4983-ba93-40e64177d2a7">
+
+# Cancela pedido
+Nesta atividade de negócio, o cliente cancela a compra de um livro.
+<img width="1426" alt="Captura de Tela 2024-03-29 às 17 07 42" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/5a91c696-f1c1-4ab5-8c2d-715c68b9152a">
+
+
+OBS: Os protótipos foram feitos para telas de dispositivos iPhone SE.
