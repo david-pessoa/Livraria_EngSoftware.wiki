@@ -9,3 +9,10 @@ Nesta atividade de negócio, o cliente compra um livro presente no catálogo da 
 
 <!--Imagem do Diagrama-->
 <img width="1133" alt="Captura de Tela 2024-03-26 às 19 33 40" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/efc5999a-e87e-42c5-809c-56379acab29e">
+
+# Entregador modifica informações presentes no perfil
+Nesta atividade de negócio, o entregador modifica as informações de seu perfil como Nome, foto de perfil, documentos, etc.
+
+<!--Imagem do Diagrama-->
+<img width="987" alt="Captura de Tela 2024-03-29 às 16 44 49" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/87ea3254-6cbe-4423-9e85-30a88c962df6">
+
