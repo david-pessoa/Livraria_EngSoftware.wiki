@@ -4,7 +4,8 @@ Nesta atividade de negócio, o cliente realiza a compra de um livro existente no
 
 # Cancela pedido
 Nesta atividade de negócio, o cliente cancela a compra de um livro.
-<img width="1426" alt="Captura de Tela 2024-03-29 às 17 07 42" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/5a91c696-f1c1-4ab5-8c2d-715c68b9152a">
+<img width="1333" alt="Captura de Tela 2024-03-31 às 00 37 14" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/22400ef3-e1d0-4422-8df6-2554536f9f91">
+
 
 # Gerencia carrinho
 Nesta atividade de negócio, o cliente adiciona e/ou remove itens de seu carrinho. No exemplo a seguir, ele adiciona o livro "A revolução dos bichos" e, em seguida, exclui "Neuromancer 1" do carrinho.
