@@ -1,6 +1,7 @@
 # Compra de livro
 Nesta atividade de negócio, o cliente realiza a compra de um livro existente no catálogo
-<img width="1375" alt="Captura de Tela 2024-03-29 às 17 04 15" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/385b1e4e-7f6b-4983-ba93-40e64177d2a7">
+<img width="868" alt="Captura de Tela 2024-03-31 às 00 16 22" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/8be8201c-dcf4-40ae-955f-8560f992e11f">
+
 
 # Cancela pedido
 Nesta atividade de negócio, o cliente cancela a compra de um livro.
