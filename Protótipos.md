@@ -11,8 +11,8 @@ Nesta atividade de negócio, o cliente cancela a compra de um livro.
 Nesta atividade de negócio, o cliente adiciona e/ou remove itens de seu carrinho. No exemplo a seguir, ele adiciona o livro "A revolução dos bichos" e, em seguida, exclui "Neuromancer 1" do carrinho.
 <img width="993" alt="Captura de Tela 2024-03-31 às 00 30 06" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/d41376f3-9dfe-442d-b1f2-126752a32dcc">
 
-# Funcionário solicita novos livros à fornecedora e atualiza estoque
-Nesta atividade de negócio, o funcionário verifica os livros ausentes no catálogo e envias suas informações à fornecedora para que ela possa entregar os livros pedidos e assim reabastecer o estoque da livraria.
+# Cliente reserva realiza reserva de livro
+Nesta atividade de negócio, o cliente, ao tentar comprar um livro fora do estoque, é informado que este não está disponível. Então, é dada a ele a opção de reservá-lo.
 
 
 
