@@ -13,7 +13,8 @@ Nesta atividade de negócio, o cliente adiciona e/ou remove itens de seu carrinh
 
 # Cliente reserva realiza reserva de livro
 Nesta atividade de negócio, o cliente, ao tentar comprar um livro fora do estoque, é informado que este não está disponível. Então, é dada a ele a opção de reservá-lo.
-<img width="1187" alt="Captura de Tela 2024-04-07 às 18 41 18" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/72163013/a5279d48-add1-4337-b1ce-ebb30218903c">
+<img width="1373" alt="Captura de Tela 2024-04-07 às 18 55 58" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/547b61bf-55cf-4370-a952-f43bf501c205">
+
 
 
 
