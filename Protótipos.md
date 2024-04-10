@@ -1,25 +1,21 @@
-# Cliente Compra de livro
+# Cliente Compra de livro - David Pessoa
 Nesta atividade de negócio, o cliente realiza a compra de um livro existente no catálogo
 <img width="868" alt="Captura de Tela 2024-03-31 às 00 16 22" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/8be8201c-dcf4-40ae-955f-8560f992e11f">
 
-# Cliente Cancela pedido
+
+# Cliente Cancela pedido - Pedro Nomura
 Nesta atividade de negócio, o cliente cancela a compra de um livro.
-<img width="1333" alt="Captura de Tela 2024-03-31 às 00 37 14" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/22400ef3-e1d0-4422-8df6-2554536f9f91">
+<img width="1414" alt="Captura de Tela 2024-04-10 às 19 15 48" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/96e3f574-b6da-42da-9fa3-9380804c55c0">
 
 
-# Cliente Gerencia carrinho
+# Cliente Gerencia carrinho - Victor Vaglieri
 Nesta atividade de negócio, o cliente adiciona e/ou remove itens de seu carrinho. No exemplo a seguir, ele adiciona o livro "A revolução dos bichos" e, em seguida, exclui "Neuromancer 1" do carrinho.
-<img width="993" alt="Captura de Tela 2024-03-31 às 00 30 06" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/d41376f3-9dfe-442d-b1f2-126752a32dcc">
+<img width="1401" alt="Captura de Tela 2024-04-10 às 19 18 41" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/d3b4117f-26d3-4560-9dd2-cbd7febd6da5">
 
-# Cliente reserva realiza reserva de livro
+
+# Cliente reserva realiza reserva de livro - João Pedro Ferreira
 Nesta atividade de negócio, o cliente, ao tentar comprar um livro fora do estoque, é informado que este não está disponível. Então, é dada a ele a opção de reservá-lo.
-<img width="1417" alt="Captura de Tela 2024-04-07 às 18 57 39" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/144d0e21-3165-443b-9193-af5571065e5a">
-
-
-
-
-
-
+<img width="1018" alt="Captura de Tela 2024-04-10 às 19 20 12" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/737ab2da-9c69-47e3-a8f1-cbb254b4d825">
 
 
 OBS: Os protótipos foram feitos para telas de dispositivos iPhone SE.
