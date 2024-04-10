@@ -8,7 +8,8 @@ Nesta atividade de negócio, o cliente realiza seu cadastro no aplicativo da liv
 Nesta atividade de negócio, o cliente compra um livro presente no catálogo da livraria.
 
 <!--Imagem do Diagrama-->
-<img width="1133" alt="Captura de Tela 2024-03-26 às 19 33 40" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/efc5999a-e87e-42c5-809c-56379acab29e">
+<img width="1145" alt="Captura de Tela 2024-04-10 às 20 00 08" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/a95c5571-5e30-41ec-9fd8-98fc84cf3d2b">
+
 
 # Entregador modifica informações presentes no perfil
 Nesta atividade de negócio, o entregador modifica as informações de seu perfil como Nome, foto de perfil, documentos, etc.
@@ -20,6 +21,7 @@ Nesta atividade de negócio, o entregador modifica as informações de seu perfi
 Nesta atividade de negócio, o funcionário da livraria fornece as informações de um livro ausente no catálogo para que a fornecedora seja notificada e reabasteça o estoque da livraria.
 
 <!--Imagem do Diagrama-->
-<img width="1105" alt="Captura de Tela 2024-03-30 às 22 44 46" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/45b8910a-f24a-469e-8f09-dd9b6aac4634">
+<img width="1170" alt="Captura de Tela 2024-04-10 às 20 14 40" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/5ad645c0-1e45-496d-9fc6-2c07c97ec4d7">
+
 
 
