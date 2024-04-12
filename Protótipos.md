@@ -10,7 +10,7 @@ Nesta atividade de negócio, o cliente cancela a compra de um livro.
 
 # Cliente Gerencia carrinho - Victor Vaglieri
 Nesta atividade de negócio, a distribuidora adiciona e/ou remove itens de seu estoque. No exemplo a seguir, ele adiciona 2 livros "A revolução dos bichos" e, em seguida, confirma a mudança.
-![image](https://github.com/david-pessoa/Livraria_EngSoftware/assets/127432508/6f75d610-9ef2-45c7-bde4-979aaaf8cce2)
+![image](https://github.com/david-pessoa/Livraria_EngSoftware/assets/127432508/61ae6633-7eef-4462-a56b-1641f35dd4d8)
 
 
 # Cliente reserva realiza reserva de livro - João Pedro Ferreira
