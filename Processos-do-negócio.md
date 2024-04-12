@@ -19,6 +19,9 @@ Nesta atividade de negócio, o cliente compra um livro presente no catálogo da 
 
 # Cliente realiza reserva
 
+<img width="1143" alt="image" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/e752f49e-4218-4873-b05a-252b14837226">
+
+
 
 
 
