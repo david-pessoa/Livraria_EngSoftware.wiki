@@ -10,6 +10,9 @@ Nesta atividade de negócio, o cliente compra um livro presente no catálogo da 
 <!--Imagem do Diagrama-->
 <img width="1145" alt="Captura de Tela 2024-04-10 às 20 00 08" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/a95c5571-5e30-41ec-9fd8-98fc84cf3d2b">
 
+# Cliente cancela pedido
+
+# Cliente realiza reserva
 
 
 
