@@ -17,7 +17,7 @@ Nesta atividade de negócio, o cliente adiciona e/ou remove itens de seu carrinh
 
 # Cliente cancela pedido
 Nesta atividade de negócio, o cliente cancela a compra de um livro.
-![image](https://github.com/david-pessoa/Livraria_EngSoftware/assets/127432508/a939db7f-2545-45bf-9dfa-58ba2defd34d)
+![image](https://github.com/david-pessoa/Livraria_EngSoftware/assets/127432508/8fbe89aa-0aa6-4f1f-8055-0305d432e179)
 
 
 # Cliente realiza reserva
