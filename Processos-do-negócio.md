@@ -12,6 +12,9 @@ Nesta atividade de negócio, o cliente compra um livro presente no catálogo da 
 
 # Cliente gerencia carrinho
 
+<img width="1083" alt="Captura de Tela 2024-04-12 às 19 33 36" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/90f1994a-c5c7-4ab8-8b86-eb7b90b20407">
+
+
 # Cliente cancela pedido
 
 # Cliente realiza reserva
