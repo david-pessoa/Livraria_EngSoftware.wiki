@@ -8,9 +8,9 @@ Nesta atividade de negócio, o cliente cancela a compra de um livro.
 <img width="1414" alt="Captura de Tela 2024-04-10 às 19 15 48" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/96e3f574-b6da-42da-9fa3-9380804c55c0">
 
 
-# fornecedora Gerencia estoque - Victor Vaglieri
-Nesta atividade de negócio, a distribuidora adiciona e/ou remove itens de seu estoque. No exemplo a seguir, ele adiciona 2 livros "A revolução dos bichos" e, em seguida, confirma a mudança.
-![image](https://github.com/david-pessoa/Livraria_EngSoftware/assets/127432508/61ae6633-7eef-4462-a56b-1641f35dd4d8)
+# Cliente Gerencia carrinho - Victor Vaglieri
+Nesta atividade de negócio, o cliente adiciona e/ou remove itens de seu carrinho. No exemplo a seguir, ele adiciona o livro "A revolução dos bichos" e, em seguida, exclui "Neuromancer 1" do carrinho.
+<img width="1401" alt="Captura de Tela 2024-04-10 às 19 18 41" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/d3b4117f-26d3-4560-9dd2-cbd7febd6da5">
 
 
 # Cliente reserva realiza reserva de livro - João Pedro Ferreira
