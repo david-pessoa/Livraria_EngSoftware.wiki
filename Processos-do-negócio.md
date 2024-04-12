@@ -17,6 +17,8 @@ Nesta atividade de negócio, o cliente adiciona e/ou remove itens de seu carrinh
 
 # Cliente cancela pedido
 Nesta atividade de negócio, o cliente cancela a compra de um livro.
+![image](https://github.com/david-pessoa/Livraria_EngSoftware/assets/127432508/3310a653-112e-452e-bd19-7bdf7135c202)
+
 
 # Cliente realiza reserva
 Nesta atividade de negócio, o cliente, ao tentar comprar um livro fora do estoque, é informado que este não está disponível. Então, é dada a ele a opção de reservá-lo. 
