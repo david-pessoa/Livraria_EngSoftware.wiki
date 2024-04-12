@@ -13,7 +13,7 @@ Nesta atividade de negócio, o cliente adiciona e/ou remove itens de seu carrinh
 <img width="1401" alt="Captura de Tela 2024-04-10 às 19 18 41" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/d3b4117f-26d3-4560-9dd2-cbd7febd6da5">
 
 
-# Cliente reserva realiza reserva de livro - João Pedro Ferreira
+# Cliente realiza reserva de livro - João Pedro Ferreira
 Nesta atividade de negócio, o cliente, ao tentar comprar um livro fora do estoque, é informado que este não está disponível. Então, é dada a ele a opção de reservá-lo.
 <img width="1018" alt="Captura de Tela 2024-04-10 às 19 20 12" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/737ab2da-9c69-47e3-a8f1-cbb254b4d825">
 
