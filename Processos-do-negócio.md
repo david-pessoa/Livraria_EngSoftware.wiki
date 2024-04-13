@@ -25,6 +25,12 @@ Nesta atividade de negócio, o cliente, ao tentar comprar um livro fora do estoq
 
 <img width="1143" alt="image" src="https://github.com/david-pessoa/Livraria_EngSoftware/assets/104323068/e752f49e-4218-4873-b05a-252b14837226">
 
+# Fornecedor reabastece estoque
+Nesta atividade de negócio, o fornecedor informa quais livros serão enviados enviados de acordo da demanda exigida, tambem informa as datas de envio e de entrega. Então, é feito pagamento referente aos livros enviados.
+
+![image](https://github.com/david-pessoa/Livraria_EngSoftware/assets/127432508/8736bca3-37d8-41ae-b3a7-f81f5861ce07)
+
+
 
 
 
